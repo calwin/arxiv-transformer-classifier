@@ -1,0 +1,34 @@
+# Data (4.8GB dataset)
+data/
+*.json.gz
+
+# Model checkpoints
+models/best_model.pt
+models/tokenizer.json
+
+# MLflow
+mlruns/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env
+.env
+.venv/
+venv/
